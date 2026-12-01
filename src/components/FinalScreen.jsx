@@ -36,9 +36,14 @@ const FinalScreen = ({ onReplay }) => {
           and hopefully some better memories ahead.
         </p>
 
-        <div className="text-4xl mb-7">
-          🥹 ❤️‍🩹 ✨
-        </div>
+<div className="mt-6 mb-8 p-5 bg-amber-50 rounded-2xl border border-amber-200">
+  <p className="text-xs tracking-[0.25em] text-amber-700 mb-3">
+    A SECRET NOTE FOR HRISHIKESH
+  </p>
+  <p className="text-lg leading-relaxed text-[#45515D] italic font-serif">
+    Hrishikesh, if you're still reading this, just know that behind all these stupid jokes, there is someone who genuinely values having you around.
+  </p>
+</div>
 
         <p className="text-xl font-serif italic text-[#A66A55] mb-10">
           Some bonds are worth repairing.
