@@ -18,7 +18,7 @@ const Question = ({ onYes }) => {
         </p>
 
         <h2 className="text-3xl md:text-4xl font-serif text-[#263445] mb-7">
-          One Last Question, Detective.
+          One Last Question, Hrishikesh.
         </h2>
 
         <p className="text-lg text-gray-600 leading-relaxed mb-10">
