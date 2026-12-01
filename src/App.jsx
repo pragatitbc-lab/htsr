@@ -25,9 +25,11 @@ function App() {
       {/* Detective story slides */}
       {!showPoem && !showQuestion && !showFinal && (
         <Frame
-          emoji={story[current].emoji}
-          title={story[current].title}
-          text={story[current].text}
+  emoji={story[current].emoji}
+  title={story[current].title}
+  text={story[current].text}
+  currentStep={current + 1}
+  totalSteps={story.length}
           onNext={() => {
             if (current === story.length - 1) {
               setShowPoem(true);
