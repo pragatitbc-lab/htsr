@@ -47,7 +47,7 @@ const Frame = ({ emoji, title, text, onNext }) => {
         </button>
 
         <div className="mt-8 text-xs tracking-widest text-gray-400">
-          THE BHAAU FILES • CASE 001
+          THE HRISHIKESH FILES • BHANDAN 002
         </div>
 
       </div>
