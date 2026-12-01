@@ -1,45 +1,62 @@
-// export default FinalScreen;
+
 import { useEffect, useState } from "react";
-import celebration from "../assets/images/celebration.png";
 
 const FinalScreen = ({ onReplay }) => {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const t = setTimeout(() => setShow(true), 200);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => setShow(true), 200);
+    return () => clearTimeout(timer);
   }, []);
 
   return (
-    <div className="flex-1 flex items-center justify-center relative px-10 py-20">
+    <div className="min-h-screen flex items-center justify-center px-5 py-12 bg-[#172536]">
+
       <div
-        className={`bg-white/90 backdrop-blur-xl rounded-[3rem] p-14 shadow-2xl text-center max-w-2xl w-full transition-all duration-700 ${
+        className={`max-w-2xl w-full bg-[#FFF8ED] rounded-[2rem] p-8 md:p-14 shadow-2xl text-center transition-all duration-700 ${
           show ? "opacity-100 scale-100" : "opacity-0 scale-95"
         }`}
       >
-        {/* Celebration Image */}
-        <img
-          src={celebration}
-          alt="celebration"
-          className="w-full max-h-[300px] object-contain mb-10"
-        />
 
-        {/* Final Message */}
-        <h1 className="text-4xl font-semibold text-gray-700 mb-6">
-          Mujhe pata tha tum zyada der naraz nahi reh sakti 🥹💖
-        </h1>
+        <div className="text-7xl mb-8 animate-pulse">
+          ☕🫶
+        </div>
 
-        <p className="text-2xl text-rose-600 mb-10">
-          Ab bas smiles hi smiles 🎉❤️
+        <p className="text-xs tracking-[0.3em] text-amber-700 mb-5">
+          CASE FILE 001 • FINAL 
         </p>
 
-        {/* Replay */}
+        <h1 className="text-3xl md:text-4xl font-serif text-[#263445] mb-8">
+          Thank you for hearing me out. ❤️
+        </h1>
+
+        <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
+          No grand promises. No pressure.
+          Just one coffee, an honest conversation
+          and hopefully some better memories ahead.
+        </p>
+
+        <div className="text-4xl mb-7">
+          🥹 ❤️‍🩹 ✨
+        </div>
+
+        <p className="text-xl font-serif italic text-[#A66A55] mb-10">
+          Some bonds are worth repairing.
+        </p>
+
+        <div className="border-t border-amber-200 pt-7">
+          <p className="text-xs tracking-widest text-gray-500">
+            FROM YOUR VERY OWN FRIEND
+          </p>
+        </div>
+
         <button
           onClick={onReplay}
-          className="px-10 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full text-xl font-medium shadow-lg hover:scale-105 transition-all duration-300"
+          className="mt-9 px-9 py-4 bg-[#263445] text-white rounded-full text-lg hover:bg-amber-700 hover:scale-105 transition-all duration-300"
         >
-          Replay 🔁
+          Revisit the case 🔍
         </button>
+
       </div>
     </div>
   );
