@@ -2,9 +2,9 @@
 const PoemSlide = ({ onNext }) => {
   const lines = [
     "I know things haven't been perfectly welded between us lately.",
-    "Maybe I messed up, maybe there was too much spatter, but I never wanted our connection to weaken.",
+    "I messed up, there was too much spatter, but I never wanted our connection to weaken.",
     "Like flux-cored wire, I hope we can withstand a little heat and fill the gaps where things went wrong.",
-    "I'm sorry for my part in the mess.",
+    "I'm really sorry Hrishikesh, please forgive me.",
     "Because some bonds are worth repairing, and ours is one I'd never want to leave unfinished."
   ];
 
