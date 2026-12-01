@@ -49,11 +49,12 @@ const FinalScreen = ({ onReplay }) => {
           Some bonds are worth repairing.
         </p>
 
-        <div className="border-t border-amber-200 pt-7">
-          <p className="text-xs tracking-widest text-gray-500">
-            FROM YOUR VERY OWN FRIEND
-          </p>
-        </div>
+        <p className="text-sm tracking-widest text-[#A66A55] font-semibold">
+  MADE WITH A LITTLE GUILT, LOTS OF COURAGE & ❤️
+</p>
+<p className="mt-3 text-xs tracking-widest text-gray-500">
+  — PRAGATI
+</p>
 
         <button
           onClick={onReplay}
