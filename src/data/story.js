@@ -6,9 +6,11 @@ export const story = [
     text: "We have a very important case. Your expertise is required immediately."
   },
   {
-    emoji: "🏢🔍",
-    title: "The Bhau Investigation",
-    text: "This bhau lives here. That bhau lives there. Somehow you know everyone in every building. 😂"
+    {
+  emoji: "🚨🏭🚗",
+  title: "BREAKING NEWS: The Talawade MIDC Mission",
+  text: "A girl wants to visit Talawade MIDC again. The only person authorised to take her there is currently busy with work, gym and approximately 47 other people. Will he accept this mission?"
+},
   },
   {
     emoji: "🏋️‍♂️💪",
