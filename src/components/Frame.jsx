@@ -1,37 +1,53 @@
-const Frame = ({ image, text, onNext }) => {
+
+const Frame = ({ emoji, title, text, onNext }) => {
   return (
-    <div className="relative flex-1 flex items-center justify-center px-10 py-16 overflow-hidden">
+    <div className="relative min-h-screen flex items-center justify-center px-5 py-12 overflow-hidden bg-[#172536]">
 
-      {/* soft decorative background */}
-      <div className="absolute -top-32 -left-32 w-96 h-96 bg-pink-300 rounded-full blur-3xl opacity-40"></div>
-      <div className="absolute bottom-0 -right-32 w-96 h-96 bg-purple-300 rounded-full blur-3xl opacity-40"></div>
+      {/* Floating decorative emojis */}
+      <div className="absolute top-12 left-8 text-4xl opacity-30 animate-bounce">
+        🔍
+      </div>
 
-      {/* main layout */}
-      <div className="relative max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+      <div className="absolute bottom-20 right-10 text-5xl opacity-30 animate-pulse">
+        ✨
+      </div>
 
-        {/* LEFT : IMAGE FRAME */}
-        <div className="flex justify-center">
-          <div className="w-[440px] h-[560px] bg-white/90 backdrop-blur-xl rounded-[3rem] shadow-2xl p-6 flex items-center justify-center">
-            <img
-              src={image}
-              alt="memory"
-              className="w-full h-full object-contain rounded-[2.5rem]"
-            />
-          </div>
+      <div className="absolute top-1/4 right-10 text-3xl opacity-20">
+        🗂️
+      </div>
+
+      {/* Main card */}
+      <div className="relative max-w-2xl w-full bg-[#FFF8ED] rounded-[2rem] p-8 md:p-14 shadow-2xl text-center">
+
+        <div className="text-sm tracking-[0.3em] text-amber-700 mb-8">
+          CLASSIFIED CASE FILE
         </div>
 
-        {/* RIGHT : TEXT CARD */}
-        <div className="bg-white/90 backdrop-blur-xl rounded-[3rem] p-12 shadow-2xl">
-          <p className="text-4xl font-medium text-gray-700 leading-relaxed mb-12 whitespace-pre-line">
-            {text}
-          </p>
+        {/* Emoji illustration */}
+        <div className="text-7xl md:text-8xl mb-8 animate-bounce">
+          {emoji}
+        </div>
 
-          <button
-            onClick={onNext}
-            className="px-14 py-4 bg-gradient-to-r from-pink-500 to-rose-500 text-white rounded-full text-2xl font-medium shadow-lg hover:scale-105 transition-all duration-300"
-          >
-            Next 💖
-          </button>
+        {/* Heading */}
+        <h1 className="text-3xl md:text-5xl font-serif font-bold text-[#263445] mb-8">
+          {title}
+        </h1>
+
+        {/* Story */}
+        <p className="text-lg md:text-2xl leading-relaxed text-gray-700 whitespace-pre-line mb-12">
+          {text}
+        </p>
+
+        {/* Next button */}
+        <button
+          onClick={onNext}
+          className="px-10 py-4 bg-[#263445] text-[#FFF8ED] rounded-full text-lg font-semibold shadow-lg hover:bg-amber-700 hover:scale-105 transition-all duration-300"
+        >
+          Next Clue 🔍
+        </button>
+
+        <div className="mt-8 text-xs tracking-widest text-gray-400">
+          THE BHAAU FILES • CASE 001
         </div>
 
       </div>
