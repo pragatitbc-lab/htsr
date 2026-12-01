@@ -18,7 +18,7 @@ export const story = [
   {
     emoji: "🥺💌",
     title: "Something I Need to Say",
-    text: "Between all our conversations, I forgot to say something important. I am genuinely sorry I hurt you."
+    text: "I may not fully understand how things felt from your side, but I know I could have handled things better. I'm genuinely sorry for my part in it."
   },
   {
     emoji: "❤️‍🩹☕",
