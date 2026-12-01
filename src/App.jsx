@@ -1,48 +1,62 @@
+
 import { useState } from "react";
 import { story } from "./data/story";
 import Frame from "./components/Frame";
-import Navbar from "./components/Navbar";
-import FloatingElements from "./components/FloatingElements";
 import Question from "./components/Question";
 import FinalScreen from "./components/FinalScreen";
+import PoemSlide from "./components/poemslide";
 
 function App() {
   const [current, setCurrent] = useState(0);
+  const [showPoem, setShowPoem] = useState(false);
   const [showQuestion, setShowQuestion] = useState(false);
   const [showFinal, setShowFinal] = useState(false);
 
   const replay = () => {
     setCurrent(0);
+    setShowPoem(false);
     setShowQuestion(false);
     setShowFinal(false);
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-br from-pink-200 via-purple-200 to-pink-300 relative overflow-hidden">
-      {/* live background hearts/candy/teddy */}
-      <FloatingElements />
+    <div className="min-h-screen bg-[#172536]">
 
-      <Navbar />
-
-      {!showQuestion && !showFinal && (
+      {/* Detective story slides */}
+      {!showPoem && !showQuestion && !showFinal && (
         <Frame
-          image={story[current].image}
+          emoji={story[current].emoji}
+          title={story[current].title}
           text={story[current].text}
           onNext={() => {
             if (current === story.length - 1) {
-              setShowQuestion(true);
+              setShowPoem(true);
             } else {
-              setCurrent((p) => p + 1);
+              setCurrent((previous) => previous + 1);
             }
           }}
         />
       )}
 
-      {showQuestion && !showFinal && (
-        <Question onYes={() => setShowFinal(true)} />
+      {/* Personal welding poem */}
+      {showPoem && !showQuestion && !showFinal && (
+        <PoemSlide
+          onNext={() => setShowQuestion(true)}
+        />
       )}
 
-      {showFinal && <FinalScreen onReplay={replay} />}
+      {/* Coffee invitation */}
+      {showQuestion && !showFinal && (
+        <Question
+          onYes={() => setShowFinal(true)}
+        />
+      )}
+
+      {/* Final screen */}
+      {showFinal && (
+        <FinalScreen onReplay={replay} />
+      )}
+
     </div>
   );
 }
