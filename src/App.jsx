@@ -51,11 +51,8 @@ function App() {
 {showQuestion && !showFinal && (
   <Question
     onYes={() => {
-      window.open(
-        "https://wa.me/917709004527?text=Pragati%2C%20mission%20accepted!%20%E2%98%95%20When%20are%20we%20going%3F",
-        "_blank"
-      );
-      setShowFinal(true);
+      window.location.href =
+        "https://wa.me/917709004527?text=Pragati%2C%20mission%20accepted!%20When%20are%20we%20going%3F";
     }}
   />
 )}
