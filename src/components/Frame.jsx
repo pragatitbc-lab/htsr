@@ -1,5 +1,5 @@
 
-const Frame = ({ emoji, title, text, onNext }) => {
+const Frame = ({ emoji, title, text, onNext, currentStep, totalSteps }) => {
   return (
     <div className="relative min-h-screen flex items-center justify-center px-5 py-12 overflow-hidden bg-[#172536]">
 
@@ -20,8 +20,9 @@ const Frame = ({ emoji, title, text, onNext }) => {
       <div className="relative max-w-2xl w-full bg-[#FFF8ED] rounded-[2rem] p-8 md:p-14 shadow-2xl text-center">
 
        <div className="text-sm tracking-[0.3em] text-amber-700 mb-3">CLASSIFIED CASE FILE</div>
-<div className="text-xs tracking-widest text-gray-500 mb-8">SUBJECT: HRISHIKESH • ACCESS LEVEL: VERY IMPORTANT</div>
-
+<div className="text-xs tracking-widest text-gray-400">
+  THE HRISHIKESH FILES • CASE {String(currentStep).padStart(2, "0")} OF {String(totalSteps).padStart(2, "0")}
+</div>
         {/* Emoji illustration */}
         <div className="text-7xl md:text-8xl mb-8 animate-bounce">
           {emoji}
