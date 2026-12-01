@@ -1,5 +1,5 @@
 
-const PoemSlide = () => {
+const PoemSlide = ({ onNext }) => {
   const lines = [
     "I know things haven't been perfectly welded between us lately.",
     "Maybe I messed up, maybe there was too much spatter, but I never wanted our connection to weaken.",
@@ -12,10 +12,12 @@ const PoemSlide = () => {
     <div className="min-h-screen flex items-center justify-center px-5 py-12 bg-[#172536]">
       <div className="max-w-xl w-full bg-[#FFF8ED] rounded-3xl p-7 md:p-10 shadow-2xl text-center">
 
-        <div className="text-4xl mb-5">⚡❤️‍🩹</div>
+        <div className="text-5xl mb-5 animate-pulse">
+          ⚡❤️‍🩹
+        </div>
 
         <p className="text-xs tracking-[0.3em] text-amber-700 mb-4">
-          A PERSONAL LETTER
+          PLEASEEEEEE READ THIS
         </p>
 
         <h2 className="text-3xl font-serif text-[#263445] mb-8">
@@ -26,8 +28,8 @@ const PoemSlide = () => {
           {lines.map((line, index) => (
             <p
               key={index}
-              className="animate-[fadeIn_1s_ease_forwards]"
               style={{ animationDelay: `${index * 1.2}s` }}
+              className="animate-pulse"
             >
               {line}
             </p>
@@ -43,6 +45,13 @@ const PoemSlide = () => {
         <p className="mt-6 text-xs tracking-widest text-gray-500">
           FROM SOMEONE WHO VALUES THIS FRIENDSHIP
         </p>
+
+        <button
+          onClick={onNext}
+          className="mt-8 px-10 py-4 bg-[#263445] text-white rounded-full hover:bg-amber-700 transition-all"
+        >
+          Continue ☕
+        </button>
 
       </div>
     </div>
