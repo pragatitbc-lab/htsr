@@ -43,7 +43,7 @@ const Frame = ({ emoji, title, text, onNext }) => {
           onClick={onNext}
           className="px-10 py-4 bg-[#263445] text-[#FFF8ED] rounded-full text-lg font-semibold shadow-lg hover:bg-amber-700 hover:scale-105 transition-all duration-300"
         >
-          Next Clue 🔍
+          {title.includes("Talawade MIDC") ? "Accept Mission 🚗" : "Next Clue 🔍"}
         </button>
 
         <div className="mt-8 text-xs tracking-widest text-gray-400">
