@@ -1,29 +1,28 @@
 
-import img1 from "../assets/images/img1.jpg";
-import img2 from "../assets/images/img2.jpg";
-import img3 from "../assets/images/img3.jpg";
-import img4 from "../assets/images/img4.jpg";
-import img5 from "../assets/images/img5.jpg";
-
 export const story = [
   {
-    image: img1,
-    text: "Hello Detective! Your expertise in identifying which bhau lives in which building is urgently required. We have a very important case."
+    emoji: "🕵️‍♂️",
+    title: "Hello, Detective!",
+    text: "We have a very important case. Your expertise is required immediately."
   },
   {
-    image: img2,
-    text: "Case 01: A random building appears. And suddenly, you know which bhau lives here, which bhau lives there. Honestly, Pune needs your residential intelligence department."
+    emoji: "🏢🔍",
+    title: "The Bhau Investigation",
+    text: "This bhau lives here. That bhau lives there. Somehow you know everyone in every building. 😂"
   },
   {
-    image: img3,
-    text: "Case 02: The man who manages work, gym and somehow still finds time for people. I hope work is treating you well. Don't forget to take breaks, Mr Busy."
+    emoji: "🏋️‍♂️💪",
+    title: "The Fitness Alibi",
+    text: "Work, gym, people and a thousand things to do. How do you manage it all?"
   },
   {
-    image: img4,
-    text: "Case 03: Somewhere between all our conversations, jokes and random moments, I think I haven't said something important enough."
+    emoji: "🥺💌",
+    title: "Something I Need to Say",
+    text: "Between all our conversations, I forgot to say something important. I am genuinely sorry I hurt you."
   },
   {
-    image: img5,
-    text: "Case closed. The suspect is me. I genuinely want to say sorry. I feel I have hurt you, and I don't want to make excuses. I would really like to understand how you feel and make things right."
+    emoji: "❤️‍🩹☕",
+    title: "Case Closed?",
+    text: "I don't expect everything to become normal immediately. I would just love to listen, understand and hopefully make things right. One coffee, whenever you're comfortable?"
   }
 ];
